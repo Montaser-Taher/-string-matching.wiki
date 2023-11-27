@@ -22,4 +22,10 @@ This cycle will repeat for each letter in the long string until a full match is 
 
 
 
-For this project, we will be proceeding with the Boyer-Moore Algorithm, given that it integrates a part of both the Naive-Algorithm and Knuth Morris Algorithm. 
+For this project, we will be proceeding with the Boyer-Moore Algorithm, given that it integrates a part of both the Naive-Algorithm and Knuth Morris Algorithm, and it happens to be the most efficient solution as a string matching algorithm. This of course comes with a greater complexity in its code structure.
+
+
+## Knuth-Morris-Pratt - (KMP) Algorithm
+The KMP Algorithm has a similar approach to the brute force algorithm, though a bit more complex & efficient.
+
+The algorithm takes in a long string, as mentioned (e.g: *AAAABACAGATACAAA*) and a pattern to search for within (e.g: *BACAGA*)
