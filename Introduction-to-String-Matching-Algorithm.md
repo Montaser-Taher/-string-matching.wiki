@@ -28,4 +28,4 @@ For this project, we will be proceeding with the Boyer-Moore Algorithm, given th
 ## Knuth-Morris-Pratt - (KMP) Algorithm
 The KMP Algorithm has a similar approach to the brute force algorithm, though a bit more complex & efficient.
 
-The algorithm takes in a long string, as mentioned (e.g: *AAAABACAGATACAAA*) and a pattern to search for within (e.g: *BACAGA*)
+The algorithm takes in a long string, as mentioned (e.g: **AAAABACAGATACAAA**) and a pattern to search for within (e.g: **BACAGA**)
